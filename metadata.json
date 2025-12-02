@@ -1,0 +1,5 @@
+{
+  "name": "Inefi OTA Dashboard",
+  "description": "A web application to manage and monitor Over-The-Air (OTA) updates for standalone devices, based on the Inefi Standalone OTA Capability PRD.",
+  "requestFramePermissions": []
+}
